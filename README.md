@@ -1,0 +1,1 @@
+This repo contains two repositories together: ai-system and ap_ar_frontend
